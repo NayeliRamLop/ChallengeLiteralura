@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Maven wrapper jar (si luego agregas wrapper, mantiene el jar versionado por default)
+!.mvn/wrapper/maven-wrapper.jar
